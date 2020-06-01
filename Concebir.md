@@ -20,8 +20,8 @@ el poder de decisión a los demás y en no tener conciencia sobre la importancia
 voto.
 
 ### 4. Espina de pescado
-![](file:///C:/Users/Usuario/Documents/FRANCY/7ee23e97-7470-4e62-8472-915adada1bec.jpg)
 
+![](file:///C:/Users/ADM/Desktop/WhatsApp%20Image%202020-06-01%20at%205.09.12%20PM.jpeg)
 
 ### 5. Titulo del proyecto
 ¡Politiqueando ando!
