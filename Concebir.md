@@ -21,7 +21,7 @@ voto.
 
 ### 4. Espina de pescado
 
-![](file:///C:/Users/ADM/Desktop/WhatsApp%20Image%202020-06-01%20at%205.09.12%20PM.jpeg)
+https://ibb.co/sshYFJ2
 
 ### 5. Titulo del proyecto
 ¡Politiqueando ando!
