@@ -21,7 +21,7 @@ voto.
 
 ### 4. Espina de pescado
 
-![](https://ibb.co/sshYFJ2)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/35157001-7813-405e-8c4b-8e38c08fde43.jpeg)
 
 ### 5. Titulo del proyecto
 ¡Politiqueando ando!
