@@ -3,7 +3,9 @@
 ***
 1. 
 
-2.
+### 2. Visión del producto
+
+Es un proyecto para las personas que tienen oportunidad electoral, o próximamente podrían tenerla, que tienen poco conocimiento acerca de la política y la democracia, y no reconocen la importancia de votar y participar en las actividades democráticas, se llama politiqueando ando y es una plataforma que ayudará a las personas a tomar conciencia e informarse sobre los aspectos políticos y democráticos, reconocer la importancia de su voto y aumentar su participación ciudadana, y a diferencia de otras plataformas que contengan información similar nuestro proyecto es bastante interactiva con el usuario y abarcamos distintos temas que son de interés para el usuario.
 
 ### 3. Descripción del problema
 
