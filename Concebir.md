@@ -1,7 +1,7 @@
 # CUADRANTE #1
 
 ***
-1. 
+### 1. Validación con 5 usuarios
 
 ### 2. Visión del producto
 
@@ -26,4 +26,4 @@ voto.
 ### 5. Titulo del proyecto
 ¡Politiqueando ando!
 
-6.
+### 6. Pitch situación del problema a resolver
