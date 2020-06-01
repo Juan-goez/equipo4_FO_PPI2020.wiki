@@ -20,7 +20,7 @@ el poder de decisión a los demás y en no tener conciencia sobre la importancia
 voto.
 
 ### 4. Espina de pescado
-![](https://www.canva.com/design/DAD8QvMLCkk/1TOEHutRs0IGGQqsRd6H2g/view?utm_content=DAD8QvMLCkk&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
+![](file:///C:/Users/Usuario/Documents/FRANCY/7ee23e97-7470-4e62-8472-915adada1bec.jpg)
 
 
 ### 5. Titulo del proyecto
