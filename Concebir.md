@@ -1,4 +1,4 @@
-## 3.Descripción del problema
+### 3.Descripción del problema
 
 En Colombia, el potencial electoral, es decir, las personas en capacidad de votar,
 alcanza los 36 millones. Pero, según datos dados por la Registraduria Nacional del
