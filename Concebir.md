@@ -19,7 +19,9 @@ del todo el sentido de la democracia. Sin embargo, la problemática radica en de
 el poder de decisión a los demás y en no tener conciencia sobre la importancia del
 voto.
 
-4. 
+### 4. Espina de pescado
+![](https://www.canva.com/design/DAD8QvMLCkk/1TOEHutRs0IGGQqsRd6H2g/view?utm_content=DAD8QvMLCkk&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
+
 
 ### 5. Titulo del proyecto
 ¡Politiqueando ando!
