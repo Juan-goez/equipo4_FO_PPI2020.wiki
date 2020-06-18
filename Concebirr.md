@@ -5,7 +5,7 @@
 ***
 
 ###  DIAGRAMA DE ESPINA DE PESCADO
-
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/c3adcb94-973a-4a30-9c0c-dda1f7bed149.jpeg)
 
 ### DECLARACIÓN DE LA SITUACIÓN DEL PROBLEMA
 
