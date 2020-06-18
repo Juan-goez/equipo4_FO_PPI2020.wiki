@@ -29,3 +29,4 @@ Es un proyecto para las personas que tienen oportunidad electoral, o que próxim
 
 **Tablero de visión de producto:**
 ![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/3055e73e-896b-465c-8b38-90d0fa71a77a.jpeg)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/d668a92a-af90-4c39-93f2-21232edabda0.jpeg)
