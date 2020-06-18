@@ -3,10 +3,9 @@
 ***
 ### 1. Validación con 5 usuarios
 
-![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/add9135e-d984-43a4-8580-4a2dbb1cff6d.png)
-![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/d632af23-a308-49a1-9de6-15403cf4491c.png)
-![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/f1e7d693-7008-4163-ad85-befa341e3da0.png)
-![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/3d7d85c9-dc31-4ef8-836f-e5f77229b143.png)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/658f13aa-1890-470f-8cce-c899f1adaa38.png)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/aa1823d5-7d02-4d76-89b0-e752595b6467.png)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/37489b01-6307-4bad-8f1c-24f2fcc36253.png)
 ### 2. Visión del producto
 
 Es un proyecto para las personas que tienen oportunidad electoral, o próximamente podrían tenerla, que tienen poco conocimiento acerca de la política y la democracia, y no reconocen la importancia de votar y participar en las actividades democráticas, se llama politiqueando ando y es una plataforma que ayudará a las personas a tomar conciencia e informarse sobre los aspectos políticos y democráticos, reconocer la importancia de su voto y aumentar su participación ciudadana, y a diferencia de otras plataformas que contengan información similar nuestro proyecto es bastante interactiva con el usuario y abarcamos distintos temas que son de interés para el usuario.
