@@ -32,3 +32,38 @@ Es un proyecto para las personas que tienen oportunidad electoral, o que próxim
 
 ![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/3055e73e-896b-465c-8b38-90d0fa71a77a.jpeg)
 ![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/d668a92a-af90-4c39-93f2-21232edabda0.jpeg)
+
+<table>
+ <tr>
+   <td>Nombre usuario </td>
+    <td> Cargo  </td>
+    <td> Firma </td>
+    <td> ¿Por qué es importante y útil la idea de proyecto?  </td>
+    <td> ¿Cuál es su público objetivo (a quién le serviría)? </td>
+  </tr>
+
+  <tr>
+    <td> Ana María Gaviria Ríos</td>
+    <td>Docente
+(Ciencias Sociales, cívica  y filosofía)
+</td>
+    <td>AnaMaGaviriaR</td>
+    <td> El proyecto es importante porque busca despertar conciencia electoral y cívica. En nuestro país existe un alto grado de indiferencia frente a los procesos democráticos, la aplicación es útil en el sentido que posibilita concienciar acerca de la importancia de hacer uso de los mecanismos de participación que tenemos como ciudadanos y las consecuencias negativas que nos trae el abstencionismo electoral.
+¡Excelente proyecto! 
+ </td>
+  </tr>
+
+  <tr>
+    <td>Celda 4</td>
+    <td>Celda 5</td>
+    <td>Celda 6</td>
+    <td> Celda 3 </td>
+  </tr>
+
+  <tr>
+    <td>Celda 4</td>
+    <td>Celda 5</td>
+    <td>Celda 6</td>
+    <td> Celda 3 </td>
+  </tr>
+</table>
