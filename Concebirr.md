@@ -19,8 +19,10 @@ La abstención y desinterés electoral y democrático, es uno de los problemas q
 
 **Descripción de los interesados:**
 
-![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/1b9b6b55-85ab-430f-b4f5-e2667ffd1027.jpeg) ![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/4e024d3a-ca64-4a50-a643-41468ec083f1.jpeg)
-![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/646c36ab-9573-4c6c-bdd1-6423e7d8bf93.jpeg)![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/f8ef0823-096d-4227-9e45-65dda285337c.jpeg)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/1b9b6b55-85ab-430f-b4f5-e2667ffd1027.jpeg) 
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/4e024d3a-ca64-4a50-a643-41468ec083f1.jpeg)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/646c36ab-9573-4c6c-bdd1-6423e7d8bf93.jpeg)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/f8ef0823-096d-4227-9e45-65dda285337c.jpeg)
 
 
 ### VISIÓN DEL PRODUCTO
