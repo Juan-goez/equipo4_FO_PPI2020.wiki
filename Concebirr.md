@@ -13,13 +13,18 @@ La abstención y desinterés electoral y democrático, es uno de los problemas q
 
 
 ### IDENTIFICACIÓN DE LOS INTERESADOS
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/1b9b6b55-85ab-430f-b4f5-e2667ffd1027.jpeg)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/4e024d3a-ca64-4a50-a643-41468ec083f1.jpeg)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/646c36ab-9573-4c6c-bdd1-6423e7d8bf93.jpeg)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/f8ef0823-096d-4227-9e45-65dda285337c.jpeg)
 
 **Matriz de los interesados:**
-
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/419da441-7e1a-441b-b098-9648d091f808.jpeg)
 
 **Descripción de los interesados:**
-
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/d668a92a-af90-4c39-93f2-21232edabda0.jpeg)
 ### VISIÓN DEL PRODUCTO
 Es un proyecto para las personas que tienen oportunidad electoral, o que próximamente podrán tenerla, que tienen poco conocimiento acerca de la política y la democracia, y no reconocen la importancia de votar y participar en las actividades democráticas, se llama politiqueando ando y es una plataforma que ayudará a las personas a tomar conciencia e informarse sobre los aspectos políticos y democráticos, reconocer la importancia de su voto y aumentar la participación ciudadana, y a diferencia de otras plataformas que contengan información similar nuestro proyecto es bastante interactivo y abarcamos distintos temas que son de interés para el usuario.
 
 **Tablero de visión de producto:**
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/d668a92a-af90-4c39-93f2-21232edabda0.jpeg)
