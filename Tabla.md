@@ -1,7 +1,7 @@
 
 <table>
  <tr>
-   <td> Celda 1 klsdaflkfdsakjlfdlkjdfa </td>
+   <td>Celda 1 klsdaflkfdsakjlfdlkjdfa  </td>
     <td> Celda 2 </td>
     <td> Celda 3 </td>
   </tr>
