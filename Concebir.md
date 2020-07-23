@@ -56,13 +56,6 @@ Es un proyecto para las personas que tienen oportunidad electoral, o que próxim
    <td>Toda la comunidad   educativa se vería beneficiada por este proyecto. Los docentes pueden encontrar en el proyecto material de apoyo para desarrollar los núcleos temáticos en referencia a las competencias ciudadanas. Y los estudiantes encontraran un proyecto claro, y con un lenguaje pertinente que posibilita despertar su atención e interés en su formación como futuros ciudadanos del país. </td>
   </tr>
 
-  <tr>
-    <td>Faryd Muñoz Gómez</td>
-    <td>Docente de Ciencias Sociales,  Economía  y Política</td>
-    <td>F.Mvñoz G</td>
-    <td> El proyecto de constitución     política de Colombia es importante para conocer nuestra carta magna, es decir, nuestras leyes que nos rigen. </td>
-    <td> Estudiantes de los Grados Once de la Institución Federico Ozanam </td>
-  </tr>
 
   <tr>
     <td>Elkin Fernando Colorado Gil</td>
