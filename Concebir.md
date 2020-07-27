@@ -67,7 +67,7 @@ Elkin Fernando Colorado Gil
  La política condiciona el bien o el mal vivir de muchas personas. Por eso me interesa el proyecto y me llena de alegría que jóvenes de la actualidad inquieten e informen sobre el manejo malo o bueno de los acontecimientos que los legisladores le están dando a nuestro país
  </td>
 <td> 
-
+El publico objetivo son todas las personas que puedan salir beneficiados con este proyecto y pueda generarle un cambio de conciencia y de pensamiento de manera positiva
 </td>
   </tr>
 
