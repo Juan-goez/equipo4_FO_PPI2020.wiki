@@ -66,7 +66,9 @@ Elkin Fernando Colorado Gil
     <td>  Es Importante y me interesa el proyecto  Primero, porque la política determina el bienestar o la desgracia de mucha gente. Hay personas, es cierto, que por formación intelectual, que por sue posición económica, por sus relaciones sociales, pueden vivir al margen de los aciertos o de los desatinos de los políticos. Son en bastante medida autosuficientes. Pero hay muchas gentes, millones de gentes, a quienes no se les dado la oportunidad de una formación intelectual, que carecen de un patrimonio, cuyos contactos con los círculos de poder son muy débiles o inexistentes. Su vida está marcada para bien o para mal, por las decisiones de los políticos. Los campesinos por ejemplo que pretenden tener un estudio superior o industrializar su producción, los trabajadores por cuenta ajena que no cuentan con otro recurso personal que su fuerza de trabajo, las numerosas mujeres, solteras o casadas, a quienes la sociedad no ha tenido a bien dotarlas de autonomía individual, están sumamente condicionadas por las decisiones políticas de la sociedad en que viven.
  La política condiciona el bien o el mal vivir de muchas personas. Por eso me interesa el proyecto y me llena de alegría que jóvenes de la actualidad inquieten e informen sobre el manejo malo o bueno de los acontecimientos que los legisladores le están dando a nuestro país
  </td>
-    <td> </td>
+<td> 
+
+</td>
   </tr>
 
    <tr>
