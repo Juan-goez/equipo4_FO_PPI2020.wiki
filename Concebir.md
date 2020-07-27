@@ -37,11 +37,11 @@ Es un proyecto para las personas que tienen oportunidad electoral, o que próxim
 
 <table >
  <tr>
-   <td>Nombre usuario </td>
-    <td> Cargo  </td>
-    <td> Firma </td>
-    <td> ¿Por qué es importante y útil la idea de proyecto?  </td>
-    <td> ¿Cuál es su público objetivo (a quién le serviría)? </td>
+   <td width="10">Nombre usuario </td>
+    <td width="10"> Cargo  </td>
+    <td width="10"> Firma </td>
+    <td width="350"> ¿Por qué es importante y útil la idea de proyecto?  </td>
+    <td width="350"> ¿Cuál es su público objetivo (a quién le serviría)? </td>
   </tr>
 
   <tr>
