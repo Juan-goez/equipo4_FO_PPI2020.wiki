@@ -55,3 +55,7 @@
 
 ### MAPA HISTORIAS DE USUARIO
 ![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/0a799f5c-77f6-4db0-bc97-754213930df6.jpeg)
+
+### PROTOTIPO
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/ccfa878e-67dc-4ccf-aa2f-c2c2b89a643c.jpeg)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/b9c76c51-fc1a-406b-a72d-0bf579e890a3.jpeg)
