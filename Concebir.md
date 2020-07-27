@@ -35,7 +35,7 @@ Es un proyecto para las personas que tienen oportunidad electoral, o que próxim
 
 ### VALIDACIÓN CON USUARIOS:
 
-<table align="center" BORDER BGCOLOR="#00FF00">
+<table>
 
  <tr>
    <td width="5">Nombre usuario </td>
