@@ -24,6 +24,7 @@
 •	Para participar de dichos foros, el usuario debe de tener un nombre de usuario para ser identificado
 
 •	Dar una libre opinión respecto a los temas por medio de los foros virtuales
+
 ![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/f7298fae-e309-4908-b028-0f79d2ef6abb.jpeg)
 
 ### Criterios de aceptación: #3
@@ -31,6 +32,7 @@
 •	Estar registrado en la plataforma
 
 •	Informar al usuario, por medio de la plataforma y animaciones, las razones de la importancia del voto.
+
 ![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/20285542-432b-4a1e-8c90-14eddfaa8bb3.jpeg)
 
 ### Criterios de aceptación #4:
@@ -40,6 +42,7 @@
 •	Informar al usuario respecto a la manera correcta de votar en las urnas.
 
 •	Simulación del voto en una urna para una explicación más clara y precisa.
+
 ![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/b4ef86ef-6076-4ae7-8fd3-1b012764d626.jpeg)
 
 ### Criterios de aceptación #5:
