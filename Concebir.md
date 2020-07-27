@@ -38,9 +38,9 @@ Es un proyecto para las personas que tienen oportunidad electoral, o que próxim
 <table align="center" border=" 1  "  >
 
  <tr>
-   <td width="6%">Nombre usuario </td>
-    <td width="6%"> Cargo  </td>
-    <td width="6%"> Firma </td>
+   <td width="5">Nombre usuario </td>
+    <td width="5"> Cargo  </td>
+    <td width="5"> Firma </td>
     <td width="450"> ¿Por qué es importante y útil la idea de proyecto?  </td>
     <td width="450"> ¿Cuál es su público objetivo (a quién le serviría)? </td>
   </tr>
