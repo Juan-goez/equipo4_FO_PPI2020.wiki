@@ -52,3 +52,6 @@
 •	Enseñar al usuario, por medio de una serie de instrucciones, los pasos que se deben tener en cuenta para saber dónde le corresponde votar y como procede a hacerlo.
 
 •	Explicar por medio de animaciones y textos.
+
+### MAPA HISTORIAS DE USUARIO
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/0a799f5c-77f6-4db0-bc97-754213930df6.jpeg)
