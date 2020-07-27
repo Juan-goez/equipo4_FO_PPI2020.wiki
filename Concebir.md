@@ -35,7 +35,7 @@ Es un proyecto para las personas que tienen oportunidad electoral, o que próxim
 
 ### VALIDACIÓN CON USUARIOS:
 
-<table>
+<table align="center" border="1" style="width:auto; height:20px;">
  <tr>
    <td>Nombre usuario </td>
     <td> Cargo  </td>
