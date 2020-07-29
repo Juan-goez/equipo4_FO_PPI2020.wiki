@@ -3,8 +3,15 @@
 # POLITIQUEANDO ANDO
 
 ### PROTOTIPO
-![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/ccfa878e-67dc-4ccf-aa2f-c2c2b89a643c.jpeg)
-![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/b9c76c51-fc1a-406b-a72d-0bf579e890a3.jpeg)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/8d1cdb11-9ff6-4f09-8715-133e37552ad9.jpeg)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/799b7601-75ea-4cfc-9efc-3f63361d53e8.jpeg)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/7ab81a4f-dfbc-49d3-8626-520f2ce7de05.jpeg)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/983699da-3853-4ba3-9545-06a537271bb5.jpeg)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/eaf8602c-673a-446d-a70b-8035d6a2c19a.jpeg)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/8e8f8204-a3d3-4926-8723-5979ebbc9555.jpeg)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/75e10890-4582-4612-898f-2f78d7e34bc0.jpeg)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/6b2ad36e-d418-4adb-b568-ae2be06b04ab.jpeg)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/579010d4-9f61-46d6-9c6f-bf6924285139.jpeg)
 
 ### MAPA HISTORIAS DE USUARIO
 ![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/0a799f5c-77f6-4db0-bc97-754213930df6.jpeg)
