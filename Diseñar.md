@@ -135,4 +135,4 @@
 ![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/0fbd4a78-94cd-4d70-9c32-1eea32a9dfae.png)
 ![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/fedf9fb2-c49d-47d3-9b0a-c51570c43ae7.png)
 
-Link jamboard: https://jamboard.google.com/d/10OrI-oo2kDkMqB12PESOJzbEOE3oltdu2e9ZmnwXDVI/viewer?ts=5f29ccb6
+Link jamboard: https://jamboard.google.com/d/10OrI-oo2kDkMqB12PESOJzbEOE3oltdu2e9ZmnwXDVI/viewer?ts=5f29ccb6&f=3
