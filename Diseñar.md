@@ -67,7 +67,7 @@
 
 •	Explicar por medio de animaciones y textos.
 
-
+### Validación#2
 <table>
 
  <tr>
