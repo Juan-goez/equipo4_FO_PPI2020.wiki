@@ -123,5 +123,7 @@
     <td>  </td>
   </tr>
 </table>
+
 ### Flujo de tareas
+
 ![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/b4fd6685-0e0f-4dc9-9068-9243dc0e84e2.png)
