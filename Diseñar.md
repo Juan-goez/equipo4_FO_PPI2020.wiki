@@ -68,4 +68,48 @@
 •	Explicar por medio de animaciones y textos.
 
 
+<table>
 
+ <tr>
+   <td width="5">Nombre usuario </td>
+    <td width="5"> Cargo  </td>
+    <td width="5"> Firma </td>
+    <td width="450"> ¿Es clara la forma cómo el prototipo soluciona el problema?  </td>
+    <td width="450"> ¿Que sugerencias tiene?¿Es fácil de usar? </td>
+  </tr>
+
+  <tr>
+    <td></td>
+    <td>
+</td>
+    <td></td>
+    <td>
+ </td>
+   <td></td>
+  </tr>
+
+
+  <tr>
+    <td></td>
+    <td></td>
+    <td> 
+
+</td>
+    <td>  
+ </td>
+<td> 
+
+</td>
+  </tr>
+
+   <tr>
+    <td>
+</td>
+    <td></td>
+    <td> 
+
+</td>
+    <td> </td>
+    <td>  </td>
+  </tr>
+</table>
