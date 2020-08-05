@@ -148,3 +148,5 @@ Link jamboard: https://jamboard.google.com/d/10OrI-oo2kDkMqB12PESOJzbEOE3oltdu2e
 ![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/b02d5756-caba-4cee-9cfa-34f713d14ff1.png)
 ![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/d5f46863-df08-485c-9572-bcdb899c120e.png)
 ![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/b88c84bd-8515-4d26-b997-4db98cf94c80.png)
+
+Link del prototipo: https://marvelapp.com/prototype/24gb15f6
