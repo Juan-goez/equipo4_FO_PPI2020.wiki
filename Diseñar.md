@@ -136,3 +136,15 @@
 ![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/fedf9fb2-c49d-47d3-9b0a-c51570c43ae7.png)
 
 Link jamboard: https://jamboard.google.com/d/10OrI-oo2kDkMqB12PESOJzbEOE3oltdu2e9ZmnwXDVI/viewer?ts=5f29ccb6&f=3
+
+### Prototipo de Alta fidelidad
+
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/9a595fec-48f0-4f45-8769-e3ac461faa76.png)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/c420b0dd-7f9e-4015-909e-7679504e610e.png)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/a9ece99a-5a0c-4380-9345-a891b417deae.png)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/ba63543a-60f3-4723-bbed-09961ac9ac5c.png)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/655ebc10-81af-4ea0-881b-731f1982a9e9.png)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/b8df969a-58d0-452d-a5e2-cdea2303f317.png)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/b02d5756-caba-4cee-9cfa-34f713d14ff1.png)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/d5f46863-df08-485c-9572-bcdb899c120e.png)
+![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/b88c84bd-8515-4d26-b997-4db98cf94c80.png)
