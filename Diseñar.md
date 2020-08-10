@@ -83,16 +83,16 @@
     <td>Ama de casa
 </td>
     <td>Beatriz Soto</td>
-    <td>Me parece super facil de usar, Felicitaciones, tener en encuenta la ortografía
+    <td>Me parece super facil de usar, Felicitaciones.
  </td>
    <td>Si, esta super clara </td>
   </tr>
 
 
   <tr>
-    <td>/td>
-    <td></td>
-    <td> 
+    <td>Francy Helena Gil Garcia</td>
+    <td>Asesora Comercial </td>
+    <td> Francy Gil G
 
 </td>
     <td>  
