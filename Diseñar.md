@@ -80,9 +80,9 @@
 
   <tr>
     <td>Beatriz Soto</td>
-    <td>
+    <td>Ama de casa
 </td>
-    <td>Ama de casa</td>
+    <td>Beatriz Soto</td>
     <td>
  </td>
    <td>Si, esta super clara </td>
