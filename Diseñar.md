@@ -83,14 +83,14 @@
     <td>Ama de casa
 </td>
     <td>Beatriz Soto</td>
-    <td>
+    <td>Me parece super facil de usar, Felicitaciones, tener en encuenta la ortografía
  </td>
    <td>Si, esta super clara </td>
   </tr>
 
 
   <tr>
-    <td>Me parece super facil de usar, Felicitaciones, tener en encuenta la ortografía</td>
+    <td>/td>
     <td></td>
     <td> 
 
