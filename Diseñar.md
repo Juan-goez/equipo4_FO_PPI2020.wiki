@@ -95,9 +95,9 @@
     <td> Francy Gil G
 
 </td>
-    <td>Si es clara, porque el problema es la abstención y ellos estan tratando de mostrar las raíces de lo que causa la abstención y ayudando a los usuarios a que sean más conscientes y conozcan mas a cerca de la política y su importancia 
+    <td>Si es clara, porque el problema es la abstención y ellos estan tratando de mostrar las raíces de lo que causa la abstención y ayudando a los usuarios a que sean más conscientes y conozcan mas a cerca de la política y su importancia.
  </td>
-<td> 
+<td> No tengo ninguna sugerencia,todo esta correcto, y si es facil de usar y es intuitiva y cualquier persona puede saber manejarla.
 
 </td>
   </tr>
