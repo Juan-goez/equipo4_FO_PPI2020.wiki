@@ -113,9 +113,9 @@
     <td> Es clara y pertinente, debido a que el usuario tiene la posibilidad de seleccionar, según su edad ( niño, adolescente o adulto) como la vida democrática es parte de su responsabilidad. El lenguaje utilizado es claro y la información que se encuentra es puntual y despierta interés. </td>
   </tr>
 <tr>
-    <td>
+    <td>Ulises Florez Cantero
 </td>
-    <td></td>
+    <td>Estudiante</td>
     <td> 
 
 </td>
