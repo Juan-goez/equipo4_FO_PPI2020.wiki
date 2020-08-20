@@ -102,8 +102,8 @@
 </td>
   </tr>
 
-   <tr>Ana María Gaviria Rios
-    <td>
+   <tr>
+    <td>Ana María Gaviria Rios
 </td>
     <td>Docente</td>
     <td> 
