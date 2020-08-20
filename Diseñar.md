@@ -116,12 +116,18 @@
     <td>Ulises Florez Cantero
 </td>
     <td>Estudiante</td>
-    <td> 
+    <td> Ulises Florez Cantero
 
 </td>
-    <td> </td>
+    <td> Si, queda claro el propósito y la problemática que busca resolver la aplicación, todos sus apartados van dirigido para resolver lo que actualmente conocemos como abstinencia electoral con ayuda de pasos a seguir que se encuentran bien redactados como para que cualquier persona pueda entender fácilmente el proceso de votación.</td>
     <td>  </td>
   </tr>
+
+<td>  
+<td>  </td>
+<td>  </td>
+</td>
+
 </table>
 
 ### Flujo de tareas
