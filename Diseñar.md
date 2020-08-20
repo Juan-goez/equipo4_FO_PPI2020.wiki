@@ -127,7 +127,7 @@
 <td> Estudiante </td>
 <td> Mariana Amariles Garcia  </td>
 <td> Si, ya que las personas tienen gran desinterés a todo lo que se ha vivido y notado aún más últimamente, este prototipo nos invita a la toma de conciencia y así mismo notar la importancia de elegir y ser elegido</td>
-<td></td>
+<td>Ninguna observación, todo está muy bien, facil de navegar por ella </td>
 </td>
 
 </table>
