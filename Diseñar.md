@@ -120,7 +120,7 @@
 
 </td>
     <td> Si, queda claro el propósito y la problemática que busca resolver la aplicación, todos sus apartados van dirigido para resolver lo que actualmente conocemos como abstinencia electoral con ayuda de pasos a seguir que se encuentran bien redactados como para que cualquier persona pueda entender fácilmente el proceso de votación.</td>
-    <td>  </td>
+    <td>La aplicación es muy intuitiva, fácil de usar y llegar a cada apartado, además es atractiva la parte visual y logra captar la atención para hacer mas fácil la comprensión del tema contenido  </td>
   </tr>
 
 <td> Mariana Amariles Garcia 
