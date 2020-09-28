@@ -163,4 +163,4 @@ Link del prototipo: https://marvelapp.com/prototype/24gb15f6
 
 ![](https://mcusercontent.com/338fe1d94f4de7f756608827c/images/82fe263a-4adc-483f-bf57-a35c86df05f1.png)
 
-### Link del Diagrama:https://app.lucidchart.com/documents/edit/bf120a27-3958-4a19-ac99-fd20fc75614f/0_0?shared=true#?folder_id=home&browser=icon
+ Link del Diagrama:https://app.lucidchart.com/documents/edit/bf120a27-3958-4a19-ac99-fd20fc75614f/0_0?shared=true#?folder_id=home&browser=icon
